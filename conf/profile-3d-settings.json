@@ -1,0 +1,33 @@
+{
+  "type": "normal",
+  "fileName": "profile-crimson-city.svg",
+  "backgroundColor": "#F7EEEE",
+  "foregroundColor": "#3A2525",
+  "strongColor": "#8E1616",
+  "weakColor": "#8E7777",
+  "radarColor": "#D84040",
+  "growingAnimation": true,
+  "contribColors": [
+    "#F1E4E4",
+    "#E8B7B7",
+    "#D97979",
+    "#D84040",
+    "#8E1616"
+  ],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#1D1616",
+    "foregroundColor": "#EEEEEE",
+    "strongColor": "#D84040",
+    "weakColor": "#B5A5A5",
+    "radarColor": "#D84040",
+    "growingAnimation": true,
+    "contribColors": [
+      "#2A1C1C",
+      "#5A2929",
+      "#8E1616",
+      "#B92B2B",
+      "#D84040"
+    ]
+  }
+}
