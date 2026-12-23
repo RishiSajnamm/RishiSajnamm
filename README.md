@@ -6,16 +6,16 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F2613F&center=true&vCenter=true&width=720&lines=Frontend+developer;Next.js+%2B+React+%2B+GSAP;Building+interfaces+that+move;Learning+Python%2C+Three.js+%26+Spline)](https://git.io/typing-svg)
 
-<a href="https://rishitheprogrammer.vercel.app">
+<a href="https://rishiprogrammer.vercel.app">
   <img src="https://img.shields.io/badge/Portfolio-Visit%20site-f2613f?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
 </a>
-<a href="https://github.com/RishiTheProgrammer">
+<a href="https://github.com/RishiSajnamm">
   <img src="https://img.shields.io/badge/GitHub-Follow-481e14?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <a href="https://x.com/RishiSajnamm">
   <img src="https://img.shields.io/badge/X-RishiSajnamm-0c0c0c?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
 </a>
-<a href="https://instagram.com/theproone_345">
+<a href="https://instagram.com/rishi_sajnamm">
   <img src="https://img.shields.io/badge/Instagram-Connect-9b3922?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
 </a>
 
