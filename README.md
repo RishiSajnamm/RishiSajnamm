@@ -2,8 +2,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0c0c0c,40:481e14,75:9b3922,100:f2613f&height=220&section=header&text=RISHI&fontSize=65&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Frontend%20Developer%20%C2%B7%20Next.js%20%C2%B7%20Motion&descAlignY=60&descSize=17" width="100%" alt="Rishi Programmer waving header"/>
 
-<img src="assets/rishi-banner.gif" width="900" alt="Animated banner: Rishi Programmer"/>
-
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=F2613F&center=true&vCenter=true&width=720&lines=Frontend+developer;Next.js+%2B+React+%2B+GSAP;Building+interfaces+that+move;Learning+Python%2C+Three.js+%26+Spline)](https://git.io/typing-svg)
 
 <a href="https://rishiprogrammer.vercel.app">
