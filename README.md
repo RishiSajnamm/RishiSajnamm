@@ -50,7 +50,7 @@ I care about clean layout, responsive grids, and motion that helps the page inst
 | Markup & style | HTML, CSS, Bootstrap |
 | Logic | JavaScript |
 | Motion | GSAP |
-| Tools | Git, GitHub, VS Code, Vercel |
+| Tools | Git, GitHub, RS Code, Vercel |
 
 ## Learning
 
@@ -75,21 +75,12 @@ I care about clean layout, responsive grids, and motion that helps the page inst
     <td width="50%" valign="top">
       <h3 align="center">Portfolio</h3>
       <p align="center">
-        Personal site built with React, Next-style frontend patterns, Bootstrap, and GSAP.
+        Personal site built with Next.js, Next-style frontend patterns, Bootstrap, Motion, and GSAP.
       </p>
       <p align="center">
-        <a href="https://rishitheprogrammer.vercel.app">Live site</a>
+        <a href="https://rishiprogrammer.vercel.app">Live site</a>
         ·
-        <a href="https://github.com/RishiTheProgrammer/Portfolio">Source</a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Admin Dashboard</h3>
-      <p align="center">
-        React dashboard with modern layout, navigation, and GSAP motion.
-      </p>
-      <p align="center">
-        <a href="https://github.com/RishiTheProgrammer/Admin-Dashboard">Source</a>
+        <a href="https://github.com/RishiSajnamm/Portfolio">Source</a>
       </p>
     </td>
   </tr>
