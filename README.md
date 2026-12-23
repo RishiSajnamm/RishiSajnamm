@@ -89,7 +89,7 @@ I care about clean layout, responsive grids, and motion that helps the page inst
 ## GitHub stats
 
 <div align="center">
-<img src="https://streak-stats.demolab.com?user=RishiTheProgrammer&hide_border=true&background=1D1616&ring=D84040&fire=8E1616&currStreakLabel=D84040&sideLabels=EEEEEE&currStreakNum=EEEEEE&sideNums=EEEEEE&dates=B5A5A5" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=RishiSajnamm&hide_border=true&background=1D1616&ring=D84040&fire=8E1616&currStreakLabel=D84040&sideLabels=EEEEEE&currStreakNum=EEEEEE&sideNums=EEEEEE&dates=B5A5A5" alt="GitHub streak"/>
 
 </div>
 
