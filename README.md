@@ -101,20 +101,11 @@ I care about clean layout, responsive grids, and motion that helps the page inst
 
 The city automatically adapts to your system's light or dark theme.
 
-## Contribution snake
-
-Generated from the real contribution graph. It updates when the Action runs.
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RishiTheProgrammer/RishiTheProgrammer/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RishiTheProgrammer/RishiTheProgrammer/output/github-snake.svg"/>
-  <img alt="Snake eating the contribution graph" src="https://raw.githubusercontent.com/RishiTheProgrammer/RishiTheProgrammer/output/github-snake.svg"/>
-</picture>
-
 <div align="center">
+
+**Build something clear. Make it move. Make it yours.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D1616,50:3A2525,100:D84040&height=120&section=footer&animation=twinkling" width="100%" alt="Waving footer"/>
 
-**Build something clear. Make it move. Make it yours.**
 
 </div>
